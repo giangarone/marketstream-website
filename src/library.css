@@ -13,7 +13,6 @@
   max-width: 450px;
   margin-top: 12px;
   margin-inline: auto;
-  text-wrap: balance;
 }
 
 .library-catalog { padding-bottom: clamp(72px, 9vw, 116px); }
