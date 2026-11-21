@@ -3,9 +3,6 @@
   isolation: isolate;
   padding-block: clamp(62px, 8vw, 108px) clamp(40px, 5vw, 64px);
   text-align: center;
-  background:
-    radial-gradient(ellipse 44% 98% at 37% 0%, color-mix(in srgb, var(--brand-indigo) 17%, transparent), transparent),
-    radial-gradient(ellipse 36% 95% at 68% 0%, color-mix(in srgb, var(--brand-purple) 12%, transparent), transparent);
 }
 .library-intro::before {
   inset: 0;
