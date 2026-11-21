@@ -10,7 +10,7 @@
 }
 .library-intro h1 { text-wrap: balance; }
 .library-intro .section-heading > p:last-child {
-  max-width: 30rem;
+  max-width: 450px;
   margin-top: 12px;
   margin-inline: auto;
   text-wrap: balance;
@@ -84,7 +84,6 @@
   .library-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-  .library-intro .section-heading > p:last-child { max-width: 330px; }
   .library-controls { padding: 16px; }
   .library-grid { grid-template-columns: 1fr; gap: 12px; }
   .library-grid .indicator-card-title { font-size: 1.125rem; }
