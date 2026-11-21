@@ -9,8 +9,9 @@
   mask-image: radial-gradient(ellipse 65% 100% at 50% 0%, #000, transparent 84%);
 }
 .library-intro h1 { text-wrap: balance; }
-.library-intro p {
-  max-width: 35rem;
+.library-intro .section-heading > p:last-child {
+  max-width: 48rem;
+  margin-top: 12px;
   margin-inline: auto;
   text-wrap: balance;
 }
