@@ -2,14 +2,11 @@ import { productImages } from './content.ts';
 import { setupIndicators } from './indicators.ts';
 import { initHeroStats } from './hero-stats.ts';
 import { initHeroStars } from './hero-stars.ts';
-import { initAurora } from './aurora.ts';
 import { initAuroraBackdrops } from './demo-aurora.ts';
-import { initPlanFeatureTooltips } from './plan-feature-tooltips.ts';
 import { initPricingBilling } from './pricing-billing.ts';
 import { setupSiteNavigation } from './site-navigation.ts';
 
 initPricingBilling();
-initPlanFeatureTooltips();
 setupIndicators();
 
 // A matching second group makes the marquee wrap without a visible jump.
@@ -26,8 +23,6 @@ for (const reviewTrack of document.querySelectorAll<HTMLElement>('.review-track'
 initHeroStats();
 initHeroStars();
 
-const pricingAurora = document.querySelector<HTMLCanvasElement>('.pricing-grid > .aurora-canvas');
-if (pricingAurora) initAurora(pricingAurora);
 initAuroraBackdrops();
 setupSiteNavigation();
 
@@ -54,7 +49,7 @@ const entranceElements = [...document.querySelectorAll<HTMLElement>([
   '.section-heading',
   '.indicators-heading', '.indicator-track',
   '.platform-media', '.depth-feature', '.depth-visual',
-  '.feature-card', '.pricing-card',
+  '.feature-card',
   '.faq-heading', '.faq-list details',
 ].join(', '))];
 let entranceObserver: IntersectionObserver | undefined;

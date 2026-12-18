@@ -19,7 +19,7 @@ The hero and “Describe your idea. AI builds it.” both embed the `#ai` scene 
 
 ## Edit content and pricing
 
-Marketing copy, FAQs, and the three mock plans are in `index.html`. Pro is $79.99 monthly or $671.92 yearly, and Elite is $149.99 monthly or $1,079.93 yearly. The switcher calculates comparison prices from the amount charged and the discount for each billing period. Pro shows 25% off Monthly and 35% off Yearly, while Elite shows 30% off Monthly and 40% off Yearly. Yearly displays the monthly equivalents above the annual total. The mock plan buttons use `aria-disabled="true"`. All acquisition links point to `#pricing`.
+Marketing copy, FAQs, and the Pro, Plus, Ultra, and Elite plans are in `index.html`. Monthly and yearly offers have their own plan grids. `src/pricing-billing.ts` switches between them and moves the aurora to the selected grid. Plan buttons are placeholders. The navigation links to `#pricing`.
 
 The hero's three social-proof stats are in `index.html` under `.hero-stats`. The figures (100K+ active users, 1M+ trades tracked, and 4.9★ average rating) are design placeholders; replace the values and labels with verified metrics before launch. They use an accessible description list and a responsive three-column layout beneath the main button. `src/hero-stats.ts` counts each `data-count-to` value up once when the group enters view, easing out over 1.6 seconds after a short entrance delay. Keep the final text and accessible labels in sync when editing targets. Symbols stay fixed, screen readers retain the final values, and reduced motion or disabled JavaScript shows the finished stats immediately.
 
@@ -29,11 +29,9 @@ The hero backdrop and product demos share the WebGL aurora renderer in `src/demo
 
 Element box and text shadows are removed throughout the site.
 
-Pricing and checkout follow the reviews. The WebGL aurora from `src/aurora.ts` is attached to `.pricing-grid` as a full-width decorative background limited to the plan cards' height; the heading and payment icons sit outside it. The quiet grid spans the checkout section and remains layered above the aurora and below the content. The aurora blends navy (`#13233c`) with the Pro plan's blue button (`#2563eb`) and light blue border (`#60a5fa`). Fine, static grain softens gradient banding and fades with the glow at the edges.
+Checkout follows the reviews. Its styles live in `src/checkout.css` and use the site’s Inter font. The WebGL aurora from `src/aurora.ts` spans the active plan grid behind the faint section grid.
 
 The FAQ heading shares the hero’s four-color aurora palette and uses the product demos’ backdrop framing and fade. The aurora pauses offscreen and in hidden tabs and holds still for reduced motion.
-
-The “Safe & Secure Checkout” block below the plans preserves the `n-safe-div` structure, spacing, responsive breakpoints, and original SVG icons from https://v1-7.webflow.io/blackfriday. It inherits the site's Inter font. Its six icons are stored in `public/assets/payments/`.
 
 ### Product demos
 
