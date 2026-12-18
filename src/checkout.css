@@ -312,6 +312,10 @@
     border-color: #3983f7;
   }
 
+  #monthly-plans .n-off-tag:not(.popular) {
+    visibility: hidden;
+  }
+
   .n-checkout-plans .n-off-tag:not(.popular) {
     background-color: #212b12;
     border-color: #a7ff33;
