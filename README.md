@@ -55,4 +55,4 @@ GitHub Pages uses **GitHub Actions** as its deployment source. Each push to `mai
 
 `vite.config.js` sets the base path to `/marketstream-website/` so scripts, styles, fonts, and images load under the GitHub Pages project URL. To deploy at a different path or a custom domain, update `base` accordingly and rebuild.
 
-The contents of `dist/` can also be served by other static hosts at the configured base path. Images and fonts are local. This repository contains no sign-in flow, payment processing, or trading engine.
+The contents of `dist/` can also be served by other static hosts at the configured base path. Images and fonts are local. The signup and sign-in dialog lives in `src/account-dialog.ts`. Replace the disabled `data-account-handoff` buttons with the corresponding account links when those destinations are ready. Authentication, payment processing, and trading are handled outside this repository.
