@@ -51,10 +51,10 @@ Brand marks identify the illustrated assets; no partnership or endorsement is im
 
 ## Publishing
 
-The public repository is https://github.com/giangarone/terminal-website and the live site is https://giangarone.github.io/terminal-website/.
+The public repository is https://github.com/giangarone/marketstream-website and the live site is https://giangarone.github.io/marketstream-website/.
 
 GitHub Pages uses **GitHub Actions** as its deployment source. Each push to `main` runs `.github/workflows/deploy.yml`, which installs dependencies, builds the site, and publishes only `dist/`. The workflow can also be run manually from the Actions tab. Do not configure Pages to serve the source folder directly: browsers need the compiled JavaScript and CSS produced by Vite.
 
-`vite.config.js` sets the base path to `/terminal-website/` so scripts, styles, fonts, and images load under the GitHub Pages project URL. To deploy at a different path or a custom domain, update `base` accordingly and rebuild.
+`vite.config.js` sets the base path to `/marketstream-website/` so scripts, styles, fonts, and images load under the GitHub Pages project URL. To deploy at a different path or a custom domain, update `base` accordingly and rebuild.
 
 The contents of `dist/` can also be served by other static hosts at the configured base path. Images and fonts are local. This repository contains no sign-in flow, payment processing, or trading engine.

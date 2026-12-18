@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/terminal-website/',
+  base: '/marketstream-website/',
   build: {
     rolldownOptions: {
       input: {
