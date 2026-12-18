@@ -103,7 +103,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: clamp(24px, 5vw, 36px);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
-  background: radial-gradient(ellipse at top left, color-mix(in srgb, var(--brand-indigo) 16%, transparent), transparent 70%), var(--surface);
+  background: var(--background);
   color: var(--text);
   overscroll-behavior: contain;
 }
@@ -127,7 +127,7 @@ html:has(.account-dialog[open]) { overflow: hidden; }
   line-height: 1;
 }
 .account-dialog-close:hover { background: var(--surface-hover); color: var(--text); }
-.account-dialog h2 { font-size: clamp(25px, 5vw, 32px); font-weight: 600; line-height: 1.15; letter-spacing: -0.04em; text-wrap: balance; }
+.account-dialog h2 { font-size: clamp(25px, 5vw, 32px); font-weight: 600; line-height: 1.15; letter-spacing: -0.04em; text-wrap: pretty; }
 .account-dialog h2:focus { outline: none; }
 .account-dialog p { margin-top: 12px; color: var(--text-description); font-size: 14px; }
 .account-dialog .account-dialog-action { width: 100%; margin-top: 24px; }
