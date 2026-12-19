@@ -80,7 +80,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .desktop-nav a[aria-current='page'], .mobile-nav a[aria-current='page'], .site-footer nav a[aria-current='page'] { color: var(--text); }
 .desktop-nav a:hover, .site-footer nav a:not([aria-disabled='true']):hover { color: var(--text); }
 .header-actions { display: flex; align-items: center; gap: 8px; }
-.button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 16px; border-radius: 100px; padding: 13px 24px; border: 0.5px solid transparent; font-size: 13px; font-weight: 500; line-height: 1.6; white-space: nowrap; }
+.button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 16px; border-radius: 100px; padding: 13px 24px; border: 0.5px solid transparent; font-size: 13px; font-weight: 500; line-height: 1.6; white-space: nowrap; }
 .button span[aria-hidden] { font-size: 18px; line-height: 1; font-weight: 400; }
 .button-primary { background: var(--button); color: var(--button-text); }
 .button-primary:hover { background: var(--button-hover); }
