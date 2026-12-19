@@ -80,13 +80,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 .desktop-nav a[aria-current='page'], .mobile-nav a[aria-current='page'], .site-footer nav a[aria-current='page'] { color: var(--text); }
 .desktop-nav a:hover, .site-footer nav a:not([aria-disabled='true']):hover { color: var(--text); }
 .header-actions { display: flex; align-items: center; gap: 8px; }
-.button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 16px; border-radius: 100px; padding: 13px 24px; border: 0.5px solid transparent; font-size: 13px; font-weight: 500; line-height: 1.6; white-space: nowrap; }
+.button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 6px; border-radius: 100px; padding: 13px 24px; border: 0.5px solid transparent; font-size: 13px; font-weight: 500; line-height: 1.6; white-space: nowrap; }
 .button span[aria-hidden] { font-size: 18px; line-height: 1; font-weight: 400; }
 .button-primary { background: var(--button); color: var(--button-text); }
 .button-primary:hover { background: var(--button-hover); }
 .button-secondary { background: var(--background); color: var(--text); border-color: var(--border-strong); }
 .button-secondary:hover { background: #1a1a1a; border-color: var(--text-secondary); }
-.button-small { min-height: 0; font-size: 13px; padding: 8px 17px; gap: 8px; }
+.button-small { min-height: 0; font-size: 13px; padding: 8px 17px; }
 .button-small span[aria-hidden] { font-size: 15px; }
 .menu-toggle { display: none; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 42px; height: 42px; padding: 0; background: none; border: 0; }
 .menu-toggle span { width: 18px; height: 1px; background: var(--text); }
@@ -620,6 +620,11 @@ details[open] .faq-indicator::after { transform: rotate(0); }
 
 /* Restrained feedback: controls change tone without shifting the layout. */
 .button { transition: background-color 180ms ease, border-color 180ms ease; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .button-arrow { transition: translate 180ms ease; }
+  .button:hover > .button-arrow { translate: 4px; }
+  .button:hover > .button-arrow-up-right { translate: 3px -3px; }
+}
 .desktop-nav a, .site-footer nav a {
   transition: color 180ms ease;
 }
@@ -671,7 +676,7 @@ details[open] .faq-indicator::after { transform: rotate(0); }
   .hero-description { font-size: 13px; max-width: 330px; margin-inline: auto; line-height: 1.8; }
   .desktop-break { display: none; }
   .hero-actions { gap: 10px; margin-top: 28px; }
-  .hero-actions .button { padding: 12px 17px; gap: 13px; font-size: 11px; min-height: 46px; }
+  .hero-actions .button { padding: 12px 17px; font-size: 11px; min-height: 46px; }
   .hero-stats { margin-top: 36px; }
   .hero-stat { padding-inline: 8px; }
   .hero-stat dt { font-size: 11px; max-width: 100px; }
