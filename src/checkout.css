@@ -96,7 +96,7 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px clamp(16px, 2vw, 26px);
+    gap: 6px;
     width: 100%;
     color: var(--text-muted);
     font-size: 13px;
