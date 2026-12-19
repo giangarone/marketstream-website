@@ -113,11 +113,6 @@
     margin-block-start: 3px;
   }
 
-  .free-plan .button {
-    min-height: 44px;
-    margin-top: 4px;
-  }
-
   @media (max-width: 600px) {
     .free-plan ul {
       flex-direction: column;
