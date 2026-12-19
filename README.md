@@ -19,7 +19,7 @@ The hero and “Describe your idea. AI builds it.” both embed the `#ai` scene 
 
 ## Edit content and pricing
 
-Marketing copy, FAQs, and the Pro, Plus, Ultra, and Elite plans are in `index.html`. Monthly and yearly offers have their own plan grids. `src/pricing-billing.ts` switches between them and moves the aurora to the selected grid. Plan buttons are placeholders. The navigation links to `#pricing`.
+Marketing copy, FAQs, and the Pro, Plus, Elite, and Ultra plans are in `index.html`. Monthly and yearly offers have their own plan grids. `src/pricing-billing.ts` switches between them and moves the aurora to the selected grid. Plan buttons are placeholders. The navigation links to `#pricing`.
 
 The hero's three social-proof stats are in `index.html` under `.hero-stats`. The figures (100K+ active users, 1M+ trades tracked, and 4.9★ average rating) are design placeholders; replace the values and labels with verified metrics before launch. They use an accessible description list and a responsive three-column layout beneath the main button. `src/hero-stats.ts` counts each `data-count-to` value up once when the group enters view, easing out over 1.6 seconds after a short entrance delay. Keep the final text and accessible labels in sync when editing targets. Symbols stay fixed, screen readers retain the final values, and reduced motion or disabled JavaScript shows the finished stats immediately.
 
