@@ -131,7 +131,7 @@ html:has(.account-dialog[open]) { overflow: hidden; }
 .account-dialog h2:focus { outline: none; }
 .account-dialog p { margin-top: 12px; color: var(--text-description); font-size: 14px; }
 .account-dialog .account-dialog-action { width: 100%; margin-top: 24px; }
-.account-dialog-action:disabled { cursor: default; opacity: 0.75; }
+.account-dialog-action[data-account-handoff='signin']:disabled { cursor: default; opacity: 0.75; }
 .account-dialog-switch {
   min-height: 44px;
   padding: 0;
